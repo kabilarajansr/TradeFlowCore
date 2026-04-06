@@ -59,7 +59,7 @@
         </dependency>
 
     </dependencies>
-    <build>
+    <build1>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -88,5 +88,5 @@
                 </configuration>
             </plugin>
         </plugins>
-    </build>
+     </build1>
 </project>
